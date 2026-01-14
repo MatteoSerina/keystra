@@ -1,0 +1,24 @@
+[project]
+name = "keystra"
+version = "0.1.0"
+description = "keystra using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]==1.8.0"
+]
+
+[project.scripts]
+keystra = "keystra.main:run"
+run_crew = "keystra.main:run"
+train = "keystra.main:train"
+replay = "keystra.main:replay"
+test = "keystra.main:test"
+run_with_trigger = "keystra.main:run_with_trigger"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"
