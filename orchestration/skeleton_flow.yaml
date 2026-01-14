@@ -1,0 +1,24 @@
+flows:
+  - name: "Collect Requirements"
+    agent: "RAA_POA"
+    input: "User input"
+    output: "Draft user stories"
+    approval_required: true
+
+  - name: "Architecture Plan"
+    agent: "Architect"
+    input: "Approved user stories"
+    output: "Technical plan"
+    approval_required: true
+
+  - name: "Development"
+    agent: "Developer"
+    input: "Technical plan"
+    output: "Code draft"
+    approval_required: true
+
+  - name: "Quality Assurance"
+    agent: "QA"
+    input: "Code draft"
+    output: "QA report"
+    approval_required: true
